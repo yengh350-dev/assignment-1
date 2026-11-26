@@ -1,0 +1,143 @@
+
+*****************************************************
+Summary
+-------
+Generated at: 2026-10-29T13:37:24+08:00
+
+Notes: 3
+Binaries: 4
+Archives: 0
+Standards: 87
+
+Apache Licensed: 85
+Generated Documents: 0
+
+JavaDocs are generated, thus a license header is optional.
+Generated files do not require license headers.
+
+2 Unknown Licenses
+
+*****************************************************
+
+Files with unapproved licenses:
+
+  commons-cli-1.6.0-src/src/site/resources/download_cli.cgi
+  commons-cli-1.6.0-src/src/site/resources/profile.jacoco
+
+*****************************************************
+
+*****************************************************
+  Files with Apache License headers will be marked AL
+  Binary files (which do not require any license headers) will be marked B
+  Compressed archives will be marked A
+  Notices, licenses etc. will be marked N
+  AL    commons-cli-1.6.0-src/CONTRIBUTING.md
+  N     commons-cli-1.6.0-src/LICENSE.txt
+  N     commons-cli-1.6.0-src/NOTICE.txt
+  AL    commons-cli-1.6.0-src/README.md
+  N     commons-cli-1.6.0-src/RELEASE-NOTES.txt
+  AL    commons-cli-1.6.0-src/pom.xml
+  AL    commons-cli-1.6.0-src/src/assembly/bin.xml
+  AL    commons-cli-1.6.0-src/src/assembly/src.xml
+  AL    commons-cli-1.6.0-src/src/changes/changes.xml
+  AL    commons-cli-1.6.0-src/src/changes/release-notes.vm
+  AL    commons-cli-1.6.0-src/src/conf/checkstyle-suppressions.xml
+  AL    commons-cli-1.6.0-src/src/conf/checkstyle.xml
+  AL    commons-cli-1.6.0-src/src/conf/spotbugs-exclude-filter.xml
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/AlreadySelectedException.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/AmbiguousOptionException.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/BasicParser.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/CommandLine.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/CommandLineParser.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/DefaultParser.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/GnuParser.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/HelpFormatter.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/MissingArgumentException.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/MissingOptionException.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/Option.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/OptionBuilder.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/OptionGroup.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/OptionValidator.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/Options.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/ParseException.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/Parser.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/PatternOptionBuilder.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/PosixParser.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/TypeHandler.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/UnrecognizedOptionException.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/Util.java
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/overview.html
+  AL    commons-cli-1.6.0-src/src/main/java/org/apache/commons/cli/package-info.java
+  B     commons-cli-1.6.0-src/src/media/logo.xcf
+  AL    commons-cli-1.6.0-src/src/site/site.xml
+  AL    commons-cli-1.6.0-src/src/site/resources/.htaccess
+ !????? commons-cli-1.6.0-src/src/site/resources/download_cli.cgi
+ !????? commons-cli-1.6.0-src/src/site/resources/profile.jacoco
+  B     commons-cli-1.6.0-src/src/site/resources/images/1x1.gif
+  B     commons-cli-1.6.0-src/src/site/resources/images/logo.png
+  B     commons-cli-1.6.0-src/src/site/resources/images/options.png
+  AL    commons-cli-1.6.0-src/src/site/resources/images/svg/commandlines.svg
+  AL    commons-cli-1.6.0-src/src/site/resources/images/svg/diagrams-cli2.js
+  AL    commons-cli-1.6.0-src/src/site/resources/images/svg/diagrams.css
+  AL    commons-cli-1.6.0-src/src/site/resources/images/svg/diagrams.js
+  AL    commons-cli-1.6.0-src/src/site/resources/images/svg/options.svg
+  AL    commons-cli-1.6.0-src/src/site/resources/images/svg/util.svg
+  AL    commons-cli-1.6.0-src/src/site/xdoc/download_cli.xml
+  AL    commons-cli-1.6.0-src/src/site/xdoc/index.xml
+  AL    commons-cli-1.6.0-src/src/site/xdoc/introduction.xml
+  AL    commons-cli-1.6.0-src/src/site/xdoc/issue-tracking.xml
+  AL    commons-cli-1.6.0-src/src/site/xdoc/mail-lists.xml
+  AL    commons-cli-1.6.0-src/src/site/xdoc/properties.xml
+  AL    commons-cli-1.6.0-src/src/site/xdoc/release_1_0.xml
+  AL    commons-cli-1.6.0-src/src/site/xdoc/release_1_2.xml
+  AL    commons-cli-1.6.0-src/src/site/xdoc/release_1_3.xml
+  AL    commons-cli-1.6.0-src/src/site/xdoc/release_1_3_1.xml
+  AL    commons-cli-1.6.0-src/src/site/xdoc/release_1_4.xml
+  AL    commons-cli-1.6.0-src/src/site/xdoc/upgrading-1.0-to-1.1.xml
+  AL    commons-cli-1.6.0-src/src/site/xdoc/usage.xml
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/AbstractParserTestCase.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/ApplicationTest.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/ArgumentIsOptionTest.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/BasicParserTest.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/CommandLineTest.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/DefaultParserTest.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/DisablePartialMatchingTest.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/GnuParserTest.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/HelpFormatterTest.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/OptionBuilderTest.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/OptionGroupTest.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/OptionTest.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/OptionsTest.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/PatternOptionBuilderTest.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/PosixParserTest.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/TypeHandlerTest.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/UtilTest.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/ValueTest.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/ValuesTest.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/bug/BugCLI133Test.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/bug/BugCLI13Test.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/bug/BugCLI148Test.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/bug/BugCLI162Test.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/bug/BugCLI18Test.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/bug/BugCLI252Test.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/bug/BugCLI265Test.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/bug/BugCLI266Test.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/bug/BugCLI71Test.java
+  AL    commons-cli-1.6.0-src/src/test/java/org/apache/commons/cli/bug/BugsTest.java
+  AL    commons-cli-1.6.0-src/src/test/resources/org/apache/commons/cli/existing-readable.file
+ 
+*****************************************************
+
+ Printing headers for text files without a valid license header...
+ 
+=====================================================
+== File: commons-cli-1.6.0-src/src/site/resources/download_cli.cgi
+=====================================================
+#!/bin/sh
+# Just call the standard mirrors.cgi script. It will use download.html
+# as the input template.
+exec /www/www.apache.org/dyn/mirrors/mirrors.cgi $*
+
+=====================================================
+== File: commons-cli-1.6.0-src/src/site/resources/profile.jacoco
+=====================================================
